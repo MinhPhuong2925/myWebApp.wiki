@@ -49,13 +49,4 @@ Nếu bạn truy cập http://example.com/user/5, kết quả trả về sẽ l�
 Thông tin người dùng có ID: 5
 
 # 3. Comment (nhận xét)
-
-Ưu điểm của Route trong Laravel:
 * Cú pháp gọn gàng, dễ đọc, dễ viết.
-* Hỗ trợ nhiều kiểu: Closure, Controller, Resource Route.
-* Có thể dễ dàng thêm middleware (kiểm tra đăng nhập, phân quyền).
-* Tách biệt rõ ràng giữa web route (routes/web.php) và API route (routes/api.php).
-
-Hạn chế (nếu chỉ dùng Closure nhiều):
-* Code sẽ khó bảo trì nếu logic phức tạp (nên tách ra Controller).
-* Khó tái sử dụng nếu viết nhiều Closure giống nhau.
