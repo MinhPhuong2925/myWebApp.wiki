@@ -48,7 +48,7 @@ Nếu bạn truy cập http://example.com/user/5, kết quả trả về sẽ l�
 
 Thông tin người dùng có ID: 5
 
-# # 3. Comment (nhận xét)
+# 3. Comment (nhận xét)
 
 Ưu điểm của Route trong Laravel:
 * Cú pháp gọn gàng, dễ đọc, dễ viết.
