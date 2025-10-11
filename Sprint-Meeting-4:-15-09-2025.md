@@ -104,7 +104,7 @@ public function book(){
     }
 
 
-View
+# View
 <div>
 
     {{ $books }}
