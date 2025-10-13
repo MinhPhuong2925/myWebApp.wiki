@@ -17,7 +17,7 @@ use Illuminate\Http\Request;
 
 class UserController extends Controller
 {
-    // API GET - Lấy danh sách người dùng
+ 
     public function index()
     {
         $users = User::all();
