@@ -30,8 +30,7 @@ Code
 php artisan make:migration create_books_table
 
 Code
-'
-<?php
+'<?php
 
 use Illuminate\Database\Migrations\Migration;
 use Illuminate\Database\Schema\Blueprint;
@@ -60,8 +59,7 @@ return new class extends Migration
     {
         Schema::dropIfExists('books');
     }
-};
-'
+};'
 
 
 # User story 9: ORM
