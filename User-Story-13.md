@@ -1,4 +1,4 @@
-# USER STORY 13 – RESTful API Request GET
+# RESTful API Request GET
 ## Miêu tả
 Người dùng muốn xem danh sách toàn bộ tài khoản trong hệ thống.
 Hệ thống sẽ cung cấp một API dạng GET tại địa chỉ /api/users, khi gọi đến sẽ trả về danh sách các bản ghi trong bảng users.
