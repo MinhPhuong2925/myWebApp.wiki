@@ -1,7 +1,7 @@
 
 # Laravel Middleware, Authentication và Blade Template
 
-## 🧩 1. Middleware
+##  1. Middleware
 
 ### **Khái niệm**
 Middleware là **lớp trung gian** nằm giữa request của người dùng và response của ứng dụng.  
@@ -53,7 +53,7 @@ Route::get('/dashboard', function () {
 
 ---
 
-## 🔐 2. Authentication (Xác thực)
+##  2. Authentication (Xác thực)
 
 ### **Khái niệm**
 Authentication là quá trình **kiểm tra danh tính người dùng** (đăng nhập, đăng xuất, đăng ký).  
@@ -91,7 +91,7 @@ if (Auth::check()) {
 
 ---
 
-## 🧱 3. Blade Template
+##  3. Blade Template
 
 ### **Khái niệm**
 Blade là **template engine** của Laravel giúp **tách riêng giao diện và logic**.  
