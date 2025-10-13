@@ -1,14 +1,11 @@
-Controllers
-Định nghĩa & vai trò
+#Controllers
+##Định nghĩa 
 
 Controller (Bộ điều khiển): Lớp trung gian giữa HTTP Request và Response. Nó:
-
+##vai trò
 Nhận dữ liệu từ Router (URL, tham số, form…).
-
 Gọi Model/Service để xử lý (truy vấn DB, nghiệp vụ, xác thực).
-
 Trả về Response: View (HTML), JSON, Redirect, File…
-
 Nguyên tắc: Controller “mảnh mai” (mỏng), không viết HTML, không nhồi quá nhiều nghiệp vụ (đưa qua Service/Form Request).
 
 Code
