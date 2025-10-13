@@ -28,9 +28,8 @@ class UserController extends Controller
     }
 }
 
-### Khai báo route
+## Khai báo route
 use App\Http\Controllers\Api\UserController;
-
 Route::get('/users', [UserController::class, 'index']);
 
 # USER STORY 14 – RESTful API Request POST
