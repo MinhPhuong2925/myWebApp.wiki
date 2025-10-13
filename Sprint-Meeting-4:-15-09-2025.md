@@ -74,7 +74,7 @@ php artisan key:generate
 php artisan migrate
 php artisan db:seed
 
-<?php
+'<?php
 
 namespace App\Models;
 
@@ -93,4 +93,4 @@ class Book extends Model
         'publish_year',
         'price',
     ];
-}
+}'
