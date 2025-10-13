@@ -64,7 +64,7 @@ Code
 
 
 # User story 9: ORM
-## Khái 
+## Khái niệm
 ORM là một kỹ thuật lập trình cho phép bạn làm việc với cơ sở dữ liệu quan hệ (như MySQL, PostgreSQL, SQL Server…) bằng cách sử dụng các đối tượng trong ngôn ngữ lập trình thay vì phải viết các câu lệnh SQL thủ công.
 Giảm thiểu hoặc loại bỏ việc viết SQL thủ công: Thay vì viết các truy vấn INSERT, SELECT, UPDATE, DELETE bằng SQL, lập trình viên thao tác với các đối tượng và phương thức trong code của mình.
 Giúp liền mạch giữa code ứng dụng (OOP) và cơ sở dữ liệu (Relational): ORM đóng vai trò cầu nối, chuyển đổi giữa thế giới đối tượng (objects, classes) và thế giới quan hệ (tables, rows, columns).
@@ -73,3 +73,24 @@ Tăng năng suất phát triển: Lập trình viên có thể tập trung vào 
 php artisan key:generate
 php artisan migrate
 php artisan db:seed
+
+<?php
+
+namespace App\Models;
+
+use Illuminate\Database\Eloquent\Factories\HasFactory;
+use Illuminate\Database\Eloquent\Model;
+
+class Book extends Model
+{
+    use HasFactory;
+
+    protected $fillable = [
+        'bookID',
+        'bookName',
+        'author',
+        'NXB',
+        'publish_year',
+        'price',
+    ];
+}
