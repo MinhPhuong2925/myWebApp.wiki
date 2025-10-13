@@ -8,7 +8,8 @@ API này được dùng cho phần giao diện hiển thị thông tin người 
 php artisan make:controller Api/UserController --api
 
 ## Code
-'<?php
+
+<?php
 namespace App\Http\Controllers\Api;
 use App\Http\Controllers\Controller;
 use App\Models\User;
@@ -25,7 +26,7 @@ class UserController extends Controller
             'data' => $users
         ], 200);
     }
-}'
+}
 
 ## Khai báo route
 'use App\Http\Controllers\Api\UserController;
