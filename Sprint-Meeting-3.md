@@ -126,6 +126,7 @@ Laravel sử dụng **Blade Template** để render View nhanh, gọn và có th
 
 ---
 
+<img width="619" height="414" alt="image" src="https://github.com/user-attachments/assets/f2d56323-d49e-472e-873f-165d3af6dfab" />
 
 
 
