@@ -30,37 +30,38 @@ Code
 php artisan make:migration create_books_table
 
 Code
+'
+<?php
 
-`<?php`
+use Illuminate\Database\Migrations\Migration;
+use Illuminate\Database\Schema\Blueprint;
+use Illuminate\Support\Facades\Schema;
 
-`use Illuminate\Database\Migrations\Migration;`
-`use Illuminate\Database\Schema\Blueprint;`
-`use Illuminate\Support\Facades\Schema;`
+return new class extends Migration
+{
+    /**
+     * Run the migrations.
+     */
+    public function up(): void
+    {
+        Schema::create('books', function (Blueprint $table) {
+            $table->id();
+            $table->timestamps();
+            $table->string('bookID');
+            $table->string('bookName');
+            $table->string('NXB');
+        });
+    }
 
-`return new class extends Migration`
-`{`
-    `/**`
-     `* Run the migrations.`
-     `*/`
-    `public function up(): void`
-    `{`
-        `Schema::create('books', function (Blueprint $table) {`
-            `$table->id();`
-            `$table->timestamps();`
-            `$table->string('bookID');`
-            `$table->string('bookName');`
-            `$table->string('NXB');`
-        `});`
-    `}`
-
-    `/**`
-     `* Reverse the migrations.`
-     `*/`
-    `public function down(): void`
-    `{`
-        `Schema::dropIfExists('book````s');`
-    `}`
-`};`
+    /**
+     * Reverse the migrations.
+     */
+    public function down(): void
+    {
+        Schema::dropIfExists('books');
+    }
+};
+'
 
 
 # User story 9: ORM
