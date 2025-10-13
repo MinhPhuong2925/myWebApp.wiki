@@ -19,8 +19,7 @@ Nhờ vậy, team làm việc chung có thể đồng bộ database dễ dàng, 
 
 ORM (Object-Relational Mapping) là phương pháp ánh xạ giữa các bảng trong cơ sở dữ liệu và các đối tượng trong lập trình hướng đối tượng.
 Eloquent là ORM mặc định của Laravel, nó giúp bạn tương tác với database bằng cách thao tác các Model (lớp PHP), thay vì viết SQL thuần. 
-Laravel
-Mỗi bảng trong database thường có một Model tương ứng. Model này đại diện cho một hàng (record) trong bảng, và bạn có thể dùng nó để tạo, đọc, cập nhật, xoá (CRUD), cũng như quản lý quan hệ giữa các bảng. 
+Laravel. Mỗi bảng trong database thường có một Model tương ứng. Model này đại diện cho một hàng (record) trong bảng, và bạn có thể dùng nó để tạo, đọc, cập nhật, xoá (CRUD), cũng như quản lý quan hệ giữa các bảng. 
 Laravel
 # User Story 8: Migration
 ## Khái niệm
